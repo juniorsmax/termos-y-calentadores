@@ -45,7 +45,7 @@ h3 { margin: 0 0 8px; font-size: 1.12rem; }
 .promo { border-top: 4px solid var(--naranja); }
 .precio { background: var(--azul-claro); padding: 8px 12px; border-radius: 8px; }
 .condiciones { font-size: .9rem; color: var(--gris); padding-left: 18px; margin: 10px 0 0; }
-.foto { aspect-ratio: 4/3; border-radius: 8px; margin-bottom: 14px; background: repeating-linear-gradient(45deg, #dde7f1, #dde7f1 10px, #e8eff6 10px, #e8eff6 20px); display: flex; align-items: center; justify-content: center; text-align: center; color: var(--gris); font-size: .85rem; padding: 10px; }
+.foto { aspect-ratio: 16/9; overflow: hidden; border-radius: 8px; margin-bottom: 14px; background: repeating-linear-gradient(45deg, #dde7f1, #dde7f1 10px, #e8eff6 10px, #e8eff6 20px); display: flex; align-items: center; justify-content: center; text-align: center; color: var(--gris); font-size: .85rem; padding: 10px; }
 
 .pasos { list-style: none; counter-reset: p; padding: 0; margin: 0; }
 .pasos li { counter-increment: p; position: relative; padding: 14px 0 14px 50px; border-bottom: 1px solid var(--borde); }
@@ -96,3 +96,5 @@ details p { margin: 10px 0 0; color: var(--gris); }
   .menu.abierto { display: flex; }
   .pie-in { grid-template-columns: 1fr; }
 }
+.foto-img { padding: 0; background: none; display: block; }
+.foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
