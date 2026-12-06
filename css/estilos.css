@@ -98,3 +98,22 @@ details p { margin: 10px 0 0; color: var(--gris); }
 }
 .foto-img { padding: 0; background: none; display: block; }
 .foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Opiniones: cinta sin fin. Se para al pasar el ratón o al tocar. */
+.cinta { overflow: hidden; padding: 4px 0 8px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.cinta-pista { display: flex; width: max-content; animation: cinta 60s linear infinite; }
+.cinta:hover .cinta-pista, .cinta:focus-within .cinta-pista, .cinta.parada .cinta-pista { animation-play-state: paused; }
+.cinta-grupo { display: flex; gap: 18px; padding-right: 18px; }
+.opinion { margin: 0; width: 320px; flex: 0 0 auto; background: #fff; border: 1px solid var(--borde); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+.opinion blockquote { margin: 0; flex: 1; }
+.opinion blockquote p { margin: 0; font-size: .95rem; }
+.opinion figcaption { font-size: .9rem; }
+.opinion figcaption span { display: block; color: var(--gris); font-size: .84rem; }
+.estrellas { margin: 0; color: var(--naranja); letter-spacing: 2px; font-size: 1.05rem; }
+@keyframes cinta { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (max-width: 600px) { .opinion { width: 270px; } }
+@media (prefers-reduced-motion: reduce) {
+  .cinta { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+  .cinta-pista { animation: none; }
+  .cinta-grupo[aria-hidden="true"] { display: none; }
+}

@@ -131,4 +131,13 @@
       });
     });
   }
+
+  // Opiniones: velocidad según el número de tarjetas y pausa al tocar (móvil).
+  var cinta = document.querySelector(".cinta");
+  if (cinta) {
+    var n = parseInt(cinta.getAttribute("data-tarjetas"), 10) || 6;
+    var pista = cinta.querySelector(".cinta-pista");
+    if (pista) pista.style.animationDuration = (n * 7) + "s";
+    cinta.addEventListener("click", function () { cinta.classList.toggle("parada"); });
+  }
 })();
