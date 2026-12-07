@@ -117,3 +117,11 @@ details p { margin: 10px 0 0; color: var(--gris); }
   .cinta-pista { animation: none; }
   .cinta-grupo[aria-hidden="true"] { display: none; }
 }
+
+/* Tabla de precios del pack */
+.tabla-pack { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: .95rem; }
+.tabla-pack caption { text-align: left; font-size: .82rem; color: var(--gris); padding-bottom: 4px; }
+.tabla-pack th, .tabla-pack td { padding: 7px 8px; border-bottom: 1px solid var(--borde); text-align: left; }
+.tabla-pack thead th { background: var(--azul-claro); color: var(--azul); font-size: .85rem; }
+.tabla-pack td { font-weight: 700; color: var(--azul); }
+.nota-pack { font-size: .82rem; color: var(--gris); margin: 0; }
