@@ -140,4 +140,28 @@
     if (pista) pista.style.animationDuration = (n * 7) + "s";
     cinta.addEventListener("click", function () { cinta.classList.toggle("parada"); });
   }
+
+  // Termos que instalamos: capacidad y vista frente/lado.
+  document.querySelectorAll(".marca").forEach(function (t) {
+    var img = t.querySelector(".marca-foto img");
+    var precio = t.querySelector(".marca-precio span");
+    function pintar() {
+      var m = t.getAttribute("data-marca"), c = t.getAttribute("data-cap"), v = t.getAttribute("data-vista");
+      img.src = img.src.replace(/[a-z]+-\d+-(frente|lado)\.webp$/, m + "-" + c + "-" + v + ".webp");
+      img.alt = img.alt.replace(/\d+ litros/, c + " litros");
+    }
+    t.querySelector(".marca-foto").addEventListener("click", function () {
+      t.setAttribute("data-vista", t.getAttribute("data-vista") === "frente" ? "lado" : "frente");
+      pintar();
+    });
+    t.querySelectorAll(".marca-caps button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        t.querySelectorAll(".marca-caps button").forEach(function (x) { x.classList.remove("on"); x.setAttribute("aria-pressed", "false"); });
+        b.classList.add("on"); b.setAttribute("aria-pressed", "true");
+        t.setAttribute("data-cap", b.getAttribute("data-cap"));
+        precio.textContent = b.getAttribute("data-precio");
+        pintar();
+      });
+    });
+  });
 })();

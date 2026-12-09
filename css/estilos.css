@@ -125,3 +125,19 @@ details p { margin: 10px 0 0; color: var(--gris); }
 .tabla-pack thead th { background: var(--azul-claro); color: var(--azul); font-size: .85rem; }
 .tabla-pack td { font-weight: 700; color: var(--azul); }
 .nota-pack { font-size: .82rem; color: var(--gris); margin: 0; }
+
+/* Fotos de los packs */
+.mini-marcas { display: flex; gap: 8px; margin: 6px 0 10px; }
+.mini-marcas figure { margin: 0; flex: 1; text-align: center; font-size: .78rem; color: var(--gris); }
+.mini-marcas img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border: 1px solid var(--borde); border-radius: 8px; background: #fff; }
+.marcas { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-bottom: 10px; }
+.marca { background: #fff; border: 1px solid var(--borde); border-radius: 12px; padding: 16px; text-align: center; }
+.marca-foto { border: 0; padding: 0; background: none; width: 100%; cursor: pointer; display: block; }
+.marca-foto img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 8px; }
+.marca h3 { margin: 8px 0 2px; }
+.marca-pack { color: var(--gris); font-size: .85rem; margin: 0 0 8px; }
+.marca-ayuda { color: var(--gris); font-size: .8rem; margin: 4px 0; }
+.marca-caps { display: flex; gap: 6px; justify-content: center; margin: 6px 0; }
+.marca-caps button { border: 1px solid var(--borde); background: #fff; border-radius: 20px; padding: 6px 14px; font-weight: 600; cursor: pointer; font: inherit; }
+.marca-caps button.on { background: var(--azul); color: #fff; border-color: var(--azul); }
+.marca-precio { font-size: 1.5rem; font-weight: 800; color: var(--azul); margin: 6px 0 0; }
